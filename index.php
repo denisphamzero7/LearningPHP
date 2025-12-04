@@ -1,21 +1,18 @@
 <?php
 /* 
-Mảng (array)
-
-mảng chỉ mục
-mảng kết hợp
-mảng đa chiều
-
-
-
+// nối chuỗi : sử dụng dấu chấm và '' để nối chuỗi.
+// xử lý chuỗi: 
+strlen(): trả về đọ dài của chuỗi
+str_word_count(): trả về bao nhiêu từ (không hỗ trợ tiếng việt)
+strrev: đảo ngược chuỗi
+strpos(): tìm chuỗi con trong chuỗi cha
 */
+$a = "học lập trình";
+$b = "học đi mà";
+$c = $a.', '.$b;  
 
-// mảng chỉ mục
-$car = ['rolroll','kia','Huyndai','toyota'];
- 
-
-foreach($car as $chi_muc=>$value){
-    echo "$value <br>";
-}
-
+echo $c;
+echo strlen($c);
+echo str_word_count($c);
+echo strpos($c,'mà');
 ?>
